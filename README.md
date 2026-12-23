@@ -11,17 +11,11 @@ Printable family lines of four figures from the **Valmiki Ramayana**. Each one f
 | **Ravana** | Sages on his father's side, rakshasas on his mother's | Uttara Kanda, sargas 2 to 12 |
 | **Hanuman** | Anjana, Kesari and Vayu, and what his names mean | Kishkindha Kanda, sarga 66 |
 
-## How to use it
+## Live website
 
-Open `index.html` in any browser. To print, choose **Print all four**, with A4 paper and 100% scale.
+👉 **https://saikumar-glitch-090.github.io/ramayana-lineages/**
 
-## Accuracy
-
-The lists of kings for Rama and Sita were checked against an English translation of the Bala Kanda. These parts still need checking against a printed edition:
-
-- Ravana's early rakshasa ancestors (Heti, Vidyutkesha)
-- Several of the wives' names
-- The short notes and the meanings of Hanuman's names
+To print, choose **Print all four**, with A4 paper and 100% scale.
 
 ---
 
