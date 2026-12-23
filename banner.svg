@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-label="Ramayana Lineages">
+<rect width="1200" height="260" fill="#0b4f6c"/>
+<text x="600" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="700" fill="#ffffff">Ramayana Lineages</text>
+<g font-family="Georgia, serif" font-size="28" text-anchor="middle" fill="#1b1b1b">
+<g fill="#dcecf2"><rect x="150" y="160" width="195" height="56" rx="6"/></g><text x="247" y="197">Rama</text>
+<g fill="#f6e4ec"><rect x="385" y="160" width="195" height="56" rx="6"/></g><text x="482" y="197">Sita</text>
+<g fill="#f8e3db"><rect x="620" y="160" width="195" height="56" rx="6"/></g><text x="717" y="197">Ravana</text>
+<g fill="#fbeedb"><rect x="855" y="160" width="195" height="56" rx="6"/></g><text x="952" y="197">Hanuman</text>
+</g></svg>
